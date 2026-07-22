@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "buildCommand": null,
+  "outputDirectory": ".",
+  "rewrites": [{ "source": "/starter-pack", "destination": "/starter-pack.html" }]
+}

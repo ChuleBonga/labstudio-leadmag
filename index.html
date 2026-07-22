@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab Studio — Free 10-Prompt Starter Pack</title>
+  <meta name="description" content="Grab Lab Studio's free 10-prompt AI starter pack. Copy-paste prompts that actually convert. Upgrade to the full 1,000+ prompt pack on Whop." />
+
+  <!-- Whop tracking pixel (do NOT edit the business id) -->
+  <script async src="https://whop.com/pixel.js" data-business="biz_mq2nWbR4AjIBlZ"></script>
+
+  <style>
+    :root { --bg:#0b0b0f; --card:#16161d; --accent:#7c5cff; --accent2:#22d3ee; --text:#f4f4f8; --muted:#a0a0b0; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:760px; margin:0 auto; padding:48px 20px 80px; }
+    .hero { text-align:center; }
+    h1 { font-size:2.4rem; margin:0 0 8px; background:linear-gradient(90deg,var(--accent),var(--accent2)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .sub { color:var(--muted); font-size:1.1rem; margin-bottom:28px; }
+    .card { background:var(--card); border:1px solid #26262f; border-radius:16px; padding:28px; margin:24px 0; }
+    label { display:block; font-weight:600; margin-bottom:6px; }
+    input[type=email] { width:100%; padding:14px; border-radius:10px; border:1px solid #33333f; background:#0f0f15; color:var(--text); font-size:1rem; }
+    button { cursor:pointer; border:0; border-radius:10px; font-weight:700; font-size:1rem; padding:14px 22px; }
+    .btn-primary { width:100%; margin-top:14px; background:linear-gradient(90deg,var(--accent),var(--accent2)); color:#fff; }
+    .cta-row { display:flex; gap:14px; flex-wrap:wrap; margin-top:8px; }
+    .cta { flex:1; min-width:200px; text-align:center; text-decoration:none; padding:16px; border-radius:12px; font-weight:700; }
+    .cta-whop { background:var(--accent); color:#fff; }
+    .cta-paypal { background:#ffc439; color:#111; }
+    .note { font-size:.85rem; color:var(--muted); margin-top:10px; }
+    ul.prompts { columns:1; padding-left:18px; }
+    ul.prompts li { margin-bottom:8px; }
+    .badge { display:inline-block; background:#1f1f29; border:1px solid #33333f; border-radius:999px; padding:4px 12px; font-size:.8rem; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <span class="badge">Lab Studio · AI Prompt Packs</span>
+      <h1>Free 10-Prompt Starter Pack</h1>
+      <p class="sub">10 copy-paste AI prompts that actually get results. No fluff. Grab it free, then go pro.</p>
+    </div>
+
+    <div class="card">
+      <h2>Get the pack (free)</h2>
+      <p>Drop your email and we'll send the download link. We only email about new prompt drops — unsubscribe anytime.</p>
+
+      <!--
+        ====================================================================
+        FORMSETUP: Replace the form action below with YOUR free Formspree
+        endpoint. Steps:
+          1. Go to https://formspree.io and create a free account.
+          2. Create a new form → copy the endpoint URL (looks like
+             https://formspree.io/f/abcdwxyz).
+          3. Paste it into the action="" attribute below, replacing the
+             PLACEHOLDER. Leave method="POST" and the hidden _next as-is.
+        ====================================================================
+      -->
+      <form action="https://formspree.io/f/REPLACE_WITH_YOUR_FORM_ID" method="POST">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        <input type="hidden" name="_next" value="https://labstudio-leadmag.vercel.app/starter-pack" />
+        <input type="hidden" name="_subject" value="New Lab Studio lead — Starter Pack" />
+        <button class="btn-primary" type="submit">Send me the free pack →</button>
+      </form>
+      <p class="note">Powered by Formspree (free tier). Owner: fill in the endpoint above.</p>
+    </div>
+
+    <div class="card">
+      <h2>What's inside the free pack</h2>
+      <ul class="prompts">
+        <li>The "Expert Persona" prompt — make any AI roleplay a domain pro</li>
+        <li>The "First-Principles" prompt — break problems down to basics</li>
+        <li>The "Swipe File" prompt — generate 20 hook variations</li>
+        <li>The "Cold Email" prompt — outreach that gets replies</li>
+        <li>The "Refactor" prompt — clean up messy code fast</li>
+        <li>The "Explain Like I'm 5" prompt — simplify anything</li>
+        <li>The "Content Engine" prompt — a week of posts in one shot</li>
+        <li>The "Negotiation" prompt — prep for any deal</li>
+        <li>The "Product Spec" prompt — turn ideas into PRDs</li>
+        <li>The "Self-Critique" prompt — make AI grade its own output</li>
+      </ul>
+      <p class="note">Full prompts + the 1,000+ master pack are in the <a href="starter-pack" style="color:var(--accent2)">Starter Pack page</a>.</p>
+    </div>
+
+    <div class="card">
+      <h2>Ready for the full arsenal?</h2>
+      <p>The free pack is a taste. The <strong>Ultimate AI Prompt Pack</strong> has 1,000+ battle-tested prompts across copywriting, coding, business and more.</p>
+      <div class="cta-row">
+        <a class="cta cta-whop" href="https://whop.com/lab-studio/the-ultimate-ai-prompt-pack-09/" target="_blank" rel="noopener">Buy on Whop — $27</a>
+        <a class="cta cta-paypal" href="https://paypal.me/ziggybonga?amount=27" target="_blank" rel="noopener">Pay with PayPal — $27</a>
+      </div>
+      <p class="note">Same product, two ways to pay. Whop handles delivery + updates automatically.</p>
+    </div>
+
+    <footer style="text-align:center;color:var(--muted);font-size:.8rem;margin-top:40px;">
+      © Lab Studio · Built $0 · <a href="https://github.com/ChuleBonga/labstudio-leadmag" style="color:var(--muted)">GitHub</a>
+    </footer>
+  </div>
+</body>
+</html>
